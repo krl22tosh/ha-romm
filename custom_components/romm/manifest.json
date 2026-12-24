@@ -1,11 +1,18 @@
 {
   "domain": "romm",
   "name": "RomM (ROM Manager)",
-  "codeowners": [],
+  "codeowners": [
+    "@krl22tosh"
+  ],
   "config_flow": true,
-  "dependencies": ["http", "panel_custom", "frontend"],
-  "documentation": "https://docs.romm.app/",
+  "dependencies": [
+    "http",
+    "panel_custom",
+    "frontend"
+  ],
+  "documentation": "https://github.com/krl22tosh/ha-romm",
   "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/krl22tosh/ha-romm/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
